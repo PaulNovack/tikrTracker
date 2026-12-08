@@ -1,3 +1,5 @@
+# This repository is no longer being maintained  V2 will be released shortly
+
 # TikrTracker
 
 # Development work is being done on new repo which will be released soon.  I am deprecating old code and making everything event based.  Should release in the next couple months a new public repo.
